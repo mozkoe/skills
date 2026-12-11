@@ -1,0 +1,22 @@
+{
+  "name": "mozkoe-skills",
+  "owner": {
+    "name": "mozkoe",
+    "email": "mozkoe@users.noreply.github.com"
+  },
+  "metadata": {
+    "description": "A personal collection of customized Agent Skills",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "git-commit",
+      "description": "Standardizes Git commit workflow and Conventional Commits messages across projects",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/git-commit"
+      ]
+    }
+  ]
+}
