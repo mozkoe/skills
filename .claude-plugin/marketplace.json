@@ -17,6 +17,15 @@
       "skills": [
         "./skills/git-commit"
       ]
+    },
+    {
+      "name": "doc-polish",
+      "description": "Polishes text and generates or optimizes READMEs and technical documentation for clarity and conciseness",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/doc-polish"
+      ]
     }
   ]
 }

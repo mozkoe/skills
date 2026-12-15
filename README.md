@@ -15,6 +15,7 @@ A personal collection of customized Agent Skills — self-contained folders of i
 | Skill | Description |
 | --- | --- |
 | [`git-commit`](./skills/git-commit) | Standardizes Git commit workflow and Conventional Commits messages across projects |
+| [`doc-polish`](./skills/doc-polish) | Polishes text and generates or optimizes READMEs and technical documentation for clarity and conciseness |
 
 ## Installation
 
@@ -56,4 +57,4 @@ license: Complete terms in LICENSE.txt
 
 ## License
 
-This repository and its skills are licensed under the [BSD 2-Clause License](./LICENSE). Each skill directory also includes its own `LICENSE.txt` for standalone distribution.
+This repository is licensed under the [BSD 2-Clause License](./LICENSE). Individual skills under [`./skills`](./skills) are licensed under the Apache License 2.0; each skill directory includes its own `LICENSE.txt` for standalone distribution.
